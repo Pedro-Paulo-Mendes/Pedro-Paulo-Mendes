@@ -86,9 +86,10 @@ Desenvolvido do zero para digitalizar e otimizar operações reais de negócio n
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Pedro-Paulo-Mendes&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pedro-Paulo-Mendes&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
-
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Pedro-Paulo-Mendes&show_icons=true&theme=radical&include_all_commits=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pedro-Paulo-Mendes&layout=compact&theme=radical" />
+</p>
 </div>
 
 <div align="center">
