@@ -1,98 +1,92 @@
-# Hi there, I'm Pedro Paulo 👋
+# Olá, eu sou o Pedro Paulo 👋
 
 <div align="center">
 
-**`Full Stack Developer | TypeScript · Node.js · Python · SQL`**
+**`Desenvolvedor Full Stack · TypeScript · React · Next.js · Node.js · PostgreSQL`**
 
-*Transformando problemas reais em soluções digitais robustas e escaláveis.*
+*Construo sistemas sob medida para pequenos negócios: do problema no balcão ao sistema rodando na loja.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-pedromendesc-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedromendesc/)
-[![GitHub](https://img.shields.io/badge/GitHub-Pedro--Paulo--Mendes-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pedro-Paulo-Mendes)
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre Mim
+## 👨‍💻 Sobre mim
 
-Sou um desenvolvedor **Full Stack** focado em construir sistemas que resolvem problemas reais de negócio — não apenas código que funciona, mas soluções que geram valor. Tenho experiência com APIs REST, modelagem de banco de dados e interfaces orientadas à experiência do usuário.
+Desenvolvo sistemas de gestão para negócios reais: assistência técnica, loja náutica, bar, escritório. Converso com o dono, entendo como a operação funciona hoje (muitas vezes no papel) e entrego um sistema que a equipe consegue usar no primeiro dia.
 
-Atualmente aprofundando conhecimentos em **Clean Architecture**, **testes automatizados** e **boas práticas de desenvolvimento** para entregar software de maior qualidade e manutenibilidade.
-
-- 🔭 Trabalhando em: **NauticSystem** — sistema de gestão para lojas náuticas
-- 🌱 Aprendendo: **Clean Architecture · Testes com Jest · Docker**
-- 💡 Interesse: Sistemas que resolvem operações reais de negócio
+- 🔭 Agora: sistema de **ordens de serviço** para uma assistência técnica de celulares
+- 🌱 Estudando: **testes automatizados**, **Clean Architecture** e **Docker**
+- 💡 Gosto de: sistemas que resolvem a operação do dia a dia, com interface simples
 - 📍 Brasil
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tecnologias
 
-**Linguagens**
+**Front-end**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Back-end & APIs**
+**Back-end e desktop**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-**Banco de Dados**
+**Banco de dados**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 **Ferramentas**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=black)
 ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
 
 ---
 
-## 🚀 Projeto em Destaque
+## 🚀 Sistemas que desenvolvi
 
-### 🚢 NauticSystem
-> **Sistema completo de gestão para lojas náuticas**
+Projetos feitos para clientes. O código é privado, mas posso mostrar funcionando.
 
-Desenvolvido do zero para digitalizar e otimizar operações reais de negócio no setor náutico. O sistema cobre o ciclo completo: verificação de produtos, controle de estoque em tempo real e lançamento de notas fiscais e recibos.
-
-| Característica | Detalhe |
-|---|---|
-| 🎯 Problema resolvido | Gestão manual e ineficiente de lojas náuticas |
-| ⚙️ Stack | Python · SQL |
-| 📦 Módulos | Estoque · Notas Fiscais · Recibos · Verificação |
-| 🔄 Status | ![Em desenvolvimento](https://img.shields.io/badge/Status-Em%20Desenvolvimento%20Ativo-orange?style=flat-square) |
+| Sistema | O que resolve | Stack |
+|---|---|---|
+| 📱 **Ordens de serviço para assistência técnica** | A loja não achava OS antigas no bloco de papel. Agora acha qualquer OS pelo nome, telefone, IMEI ou modelo, acompanha os reparos num quadro kanban, imprime a OS em duas vias e avisa o cliente pelo WhatsApp. | Next.js · TypeScript · Supabase (PostgreSQL) |
+| 🚤 **Gestão para loja náutica** | Estoque de motores, barcos e carretas com campos específicos de cada um, pedidos, trocas, cotações de fornecedores, margem de lucro e backup automático. | Electron · React · SQLite |
+| 🍺 **Vendas e comandas para bar** | O bar perdia vendas anotando no papel. Agora tem caixa, comandas por mesa, estoque, fiado com pagamento parcial e extrato mensal em PDF. | Electron · React · SQLite |
+| 🏢 **ERP e portal de clientes para escritório** | Gestão interna do escritório e um portal onde os clientes acessam suas informações. | Next.js · PostgreSQL |
 
 ---
 
-## 📌 Projetos em Destaque
+## 📌 Projetos públicos
 
 <div align="center">
 
-[![kanban-api](https://github-readme-stats.vercel.app/api/pin/?username=Pedro-Paulo-Mendes&repo=kanban-api&theme=tokyonight&hide_border=true)](https://github.com/Pedro-Paulo-Mendes/kanban-api)
+[![kanban-field](https://github-readme-stats.vercel.app/api/pin/?username=Pedro-Paulo-Mendes&repo=kanban-field&theme=tokyonight&hide_border=true)](https://github.com/Pedro-Paulo-Mendes/kanban-field)
+[![NauticSystem](https://github-readme-stats.vercel.app/api/pin/?username=Pedro-Paulo-Mendes&repo=NauticSystem&theme=tokyonight&hide_border=true)](https://github.com/Pedro-Paulo-Mendes/NauticSystem)
 [![Gerenciador-de-Produtos](https://github-readme-stats.vercel.app/api/pin/?username=Pedro-Paulo-Mendes&repo=Gerenciador-de-Produtos&theme=tokyonight&hide_border=true)](https://github.com/Pedro-Paulo-Mendes/Gerenciador-de-Produtos)
 
 </div>
 
 ---
 
-## 📊 GitHub Stats
+## 📊 Estatísticas
 
 <div align="center">
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Pedro-Paulo-Mendes&show_icons=true&theme=radical&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pedro-Paulo-Mendes&layout=compact&theme=radical" />
-</p>
-</div>
-
-<div align="center">
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Pedro-Paulo-Mendes&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&locale=pt-br" />
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pedro-Paulo-Mendes&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" />
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=Pedro-Paulo-Mendes&theme=tokyonight&hide_border=true&locale=pt_BR)](https://git.io/streak-stats)
 
@@ -100,20 +94,12 @@ Desenvolvido do zero para digitalizar e otimizar operações reais de negócio n
 
 ---
 
-## 💬 Vamos Conversar?
+## 💬 Vamos conversar?
 
-Estou aberto a oportunidades, colaborações e boas conversas sobre tecnologia e desenvolvimento de software.
+Precisa de um sistema para o seu negócio, ou quer trocar ideia sobre desenvolvimento? Me chama no LinkedIn.
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/Me%20chama%20no%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedromendesc/)
-
-</div>
-
----
-
-<div align="center">
-
-*"Código de qualidade não é só o que funciona — é o que pode ser mantido, evoluído e compreendido por qualquer dev do time."*
 
 </div>
